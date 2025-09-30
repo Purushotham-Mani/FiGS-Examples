@@ -1,0 +1,1 @@
+(nerfstudio) david@ubuntu22:~/Disk1/FiGS-Examples/notebooks$ python ../FiGS/src/figs/render/capture_generation.py 

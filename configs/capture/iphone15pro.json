@@ -16,8 +16,8 @@
             ]
     },
     "extractor": {
-        "num_images": 300,
-        "num_marked": 20,
+        "num_images": 309,
+        "num_marked": 25,
         "marker_length": 0.341,
         "marker_id": 0
     }
